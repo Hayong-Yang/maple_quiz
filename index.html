@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>초성 퀴즈 검색</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>초성 퀴즈 검색</h1>
+        <p class="subtitle">초성을 입력하면 정답을 찾아드립니다</p>
+      </header>
+
+      <div class="search-section">
+        <div class="input-group">
+          <input
+            type="text"
+            id="chosungInput"
+            placeholder="초성을 입력하세요 (예: ㅁㅇㅍㅅㅌㄹ)"
+            autocomplete="off"
+          />
+          <button id="searchBtn">검색</button>
+        </div>
+        <div class="clear-section">
+          <button id="clearBtn">초기화</button>
+        </div>
+      </div>
+
+      <div class="results-section" id="resultsSection">
+        <div class="no-results" id="noResults" style="display: none">
+          검색 결과가 없습니다.
+        </div>
+        <div id="resultsContainer"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
